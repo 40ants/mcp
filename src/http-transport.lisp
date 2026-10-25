@@ -37,6 +37,10 @@
          :initform 8080
          :reader transport-port
          :documentation "Port number to listen on.")
+   (interface :initarg :interface
+              :initform "0.0.0.0"
+              :reader transport-interface
+              :documentation "Interface to bind to.")
    (app :accessor transport-lack-app
         :documentation "Lack application instance")
    (server :accessor transport-server
@@ -175,6 +179,7 @@
   (setf (transport-server transport)
         (clack:clackup (transport-lack-app transport)
                        :server :hunchentoot
+                       :address (transport-interface transport)
                        :port (transport-port transport)
                        :use-thread nil
                        ;; We don't want clack to print message about it starting the server

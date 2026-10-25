@@ -101,7 +101,7 @@
     (values &optional))
 
 
-(defun start-server (tools-collections &key (transport :stdio) (port 8080))
+(defun start-server (tools-collections &key (transport :stdio) (port 8080) interface)
   "Start the MCP server with specified transport.
    TRANSPORT can be :stdio or :http.
    PORT is only used when transport is :http."
@@ -112,7 +112,9 @@
     (let ((transport-instance
             (ecase transport
               (:stdio (make-instance 'stdio-transport))
-              (:http (make-instance 'http-transport :port port)))))
+              (:http (if interface
+                         (make-instance 'http-transport :port port :interface interface)
+                         (make-instance 'http-transport :port port))))))
 
       (start-loop transport-instance
                   (lambda (message)
