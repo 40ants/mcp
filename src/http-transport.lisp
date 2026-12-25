@@ -22,7 +22,8 @@
            #:transport-lack-app
            #:transport-server
            #:transport-message-handler
-           #:transport-running-p))
+           #:transport-running-p
+           #:transport-interface))
 (in-package #:40ants-mcp/http-transport)
 
 
