@@ -97,7 +97,8 @@
                       (soft-list-of api))
                   &key
                   (:transport (member :stdio :http))
-                  (:port (or null integer)))
+                  (:port (or null integer))
+                  (:interface (or null string)))
     (values &optional))
 
 
