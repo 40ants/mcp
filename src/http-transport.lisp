@@ -37,6 +37,10 @@
          :initform 8080
          :reader transport-port
          :documentation "Port number to listen on.")
+   (interface :initarg :interface
+              :initform "0.0.0.0"
+              :reader transport-interface
+              :documentation "Interface to bind to.")
    (app :accessor transport-lack-app
         :documentation "Lack application instance")
    (server :accessor transport-server
@@ -175,17 +179,34 @@
   (setf (transport-server transport)
         (clack:clackup (transport-lack-app transport)
                        :server :hunchentoot
+                       :address (transport-interface transport)
                        :port (transport-port transport)
                        :use-thread nil
                        ;; We don't want clack to print message about it starting the server
-                       :silent t)))
+                       :silent t
+                       ;; Production safety: by default clack enables the debug
+                       ;; mode, where an unhandled error invokes the SBCL
+                       ;; debugger and hangs the listener thread, and it wraps
+                       ;; the app into the backtrace middleware, which prints
+                       ;; multi-line traces into stderr line by line.
+                       :debug nil
+                       :use-default-middlewares nil)))
 
 
 (defmethod stop-loop ((transport http-transport))
   "Stop the HTTP server."
   (log:debug "Stopping HTTP transport")
   (when (transport-server transport)
-    (clack:stop (transport-server transport))
+    ;; Hunchentoot's shutdown may signal JOIN-THREAD-ERROR when one of the
+    ;; worker threads dies during the stop.  This is noise, not a real
+    ;; problem, so we don't let it escape and smear the logs with a
+    ;; multi-line backtrace.
+    (handler-case
+        (clack:stop (transport-server transport))
+      #+sbcl
+      (sb-thread:join-thread-error
+        ()
+        (log:warn "Ignoring a JOIN-THREAD-ERROR during the HTTP transport shutdown")))
     (setf (transport-running-p transport) nil)))
 
 
