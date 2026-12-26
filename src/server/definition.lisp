@@ -6,27 +6,16 @@
   (:import-from #:openrpc-server/method
                 #:method-info
                 #:method-thunk)
-  (:import-from #:openrpc-server/discovery
-                #:rpc-discover)
   (:import-from #:40ants-mcp/stdio-transport
-                #:stdio-transport
-                #:send-message
-                #:make-response
-                #:make-error-response
-                #:+mcp-method-not-found+
-                #:+mcp-invalid-params+)
+                #:stdio-transport)
   (:import-from #:40ants-mcp/http-transport
                 #:http-transport)
   (:import-from #:log)
   (:import-from #:jsonrpc)
   (:import-from #:serapeum
                 #:fmt
-                #:dict*
-                #:->
-                #:dict
-                #:soft-list-of)
-  (:import-from #:serapeum
-                #:dict)
+                #:soft-list-of
+                #:->)
   (:import-from #:40ants-mcp/transport/base
                 #:start-loop)
   (:export #:mcp-server
@@ -77,7 +66,7 @@
 
 (defun initialize-rpc-server (tools-collections)
   "Initializes OpenRPC server and binds it to the "
-  (let* ((rpc-server (jsonrpc:make-server)))
+  (let ((rpc-server (jsonrpc:make-server)))
 
     (setf (openrpc-server/api::api-server mcp-server)
           rpc-server)
@@ -108,7 +97,7 @@
    PORT is only used when transport is :http."
   (log:debug "Starting MCP server with" transport "transport and tools" tools-collections)
 
-  (let* ((rpc-server (initialize-rpc-server tools-collections)))
+  (let ((rpc-server (initialize-rpc-server tools-collections)))
     ;; Create and start transport
     (let ((transport-instance
             (ecase transport

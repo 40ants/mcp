@@ -5,8 +5,7 @@
   (:import-from #:clack)
   (:import-from #:clack-sse)
   (:import-from #:lack/request
-                #:make-request
-                #:request-body-parameter)
+                #:make-request)
   (:import-from #:40ants-mcp/server/connections)
   (:import-from #:40ants-mcp/transport/base
                 #:send-message
@@ -111,9 +110,9 @@
         ((and (eq method :GET)
               (string= path-info "/mcp"))
          (log:debug "Responding with event stream" method path-info)
-         
+
          (funcall *sse-handler* env))
-        
+
         ;; Only handle POST requests to /mcp endpoint
         ((and (eq method :POST)
               (string= path-info "/mcp"))
@@ -123,9 +122,9 @@
                            ;; body later in the transport-message-handler:
                            (lack/request:make-request env)))
                 (body-string (parse-body request)))
-           
+
            (log:debug "Processing request" body-string)
-           
+
            (handler-bind ((error (lambda (e)
                                    (log:error "Error in message handler:" e)
                                    (return-error-response))))
@@ -149,7 +148,7 @@
                           (list :content-type "application/json"
                                 :mcp-protocol-version *protocol-version*)
                           (list response)))
-                   
+
                    ((consp response)
                     (log:debug "Handling a custom response" response)
                     (destructuring-bind (code headers body)
@@ -175,7 +174,7 @@
   "Start the HTTP server and begin processing requests."
   (log:debug "Starting HTTP transport on port" (transport-port transport))
   (setf (transport-message-handler transport) message-handler)
-  
+
   ;; Start the server
   (setf (transport-server transport)
         (clack:clackup (transport-lack-app transport)

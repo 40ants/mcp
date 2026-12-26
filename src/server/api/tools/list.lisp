@@ -4,14 +4,9 @@
                 #:api-methods)
   (:import-from #:openrpc-server/method
                 #:method-summary
-                #:method-info
-                #:method-thunk)
-  (:import-from #:openrpc-server/discovery
-                #:rpc-discover)
+                #:method-info)
   (:import-from #:log)
   (:import-from #:serapeum
-                #:fmt
-                #:dict*
                 #:->
                 #:dict
                 #:soft-list-of)
