@@ -22,14 +22,14 @@
   (declare (ignore message))
 
   (log:info "Sending notification about tools list change")
-  
-  (sse-server:send-event! sse-stream 
+
+  (sse-server:send-event! sse-stream
                           "message"
                           "{
   \"jsonrpc\": \"2.0\",
   \"method\": \"notifications/tools/list_changed\"
 }")
-  
+
   (finish-output sse-stream))
 
 

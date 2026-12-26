@@ -5,12 +5,9 @@
   (:import-from #:openrpc-server/method
                 #:method-info
                 #:method-thunk)
-  (:import-from #:openrpc-server/discovery
-                #:rpc-discover)
   (:import-from #:log)
   (:import-from #:serapeum
                 #:fmt
-                #:dict*
                 #:->
                 #:dict
                 #:soft-list-of)
@@ -53,7 +50,7 @@
   (:param arguments hash-table  "Arguments of a tool.")
   (:result tool-call-response)
   (log:debug "Called tool" name)
-  
+
   (let ((tool (search-tool name (server-tools-collections mcp-server))))
     (cond
       (tool

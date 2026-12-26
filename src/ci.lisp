@@ -16,6 +16,7 @@
   :on-pull-request t
   :cache t
   :jobs ((40ants-ci/jobs/linter:linter
+          :mallet t
           :asdf-systems ("40ants-mcp"
                          "40ants-mcp-docs"
                          "40ants-mcp-tests")

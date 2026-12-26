@@ -4,9 +4,7 @@
   (:import-from #:40ants-mcp/http-transport
                 #:transport-lack-app
                 #:transport-message-handler
-                #:make-request-handler
                 #:http-transport
-                #:transport-app
                 #:start-loop
                 #:stop-loop
                 #:transport-server
@@ -31,7 +29,7 @@
     (when id
       (setf (gethash "id" payload)
             id))
-    
+
     (yason:with-output-to-string* ()
       (yason:encode payload))))
 
@@ -43,13 +41,13 @@
            (messages nil)
            ;; No tools for this test:
            (rpc-server (initialize-rpc-server nil)))
-      
+
       (setf (transport-message-handler transport)
             (lambda (message)
               (let ((result (handle-message rpc-server message)))
                 (push message messages)
                 (values result))))
-      
+
       (testing "POST to /mcp endpoint"
         (let* ((request (make-json-rpc-request "echo"
                                                (dict "text" "Hello World!")
@@ -102,13 +100,13 @@
     (let ((transport (make-instance 'http-transport :port 8082))
           (messages nil)
           (rpc-server (initialize-rpc-server nil)))
-      
+
       (setf (transport-message-handler transport)
             (lambda (message)
               (let ((result (handle-message rpc-server message)))
                 (push message messages)
                 (values result))))
-      
+
       (unwind-protect
            (testing "Notification should return 202 Accepted"
              (let* ((request (make-json-rpc-request "echo"
@@ -138,9 +136,9 @@
 
 (deftest http-transport-clackup-arguments-test
   (testing "start-loop should run the server without the debugger and without default middlewares"
-    (let* ((transport (make-instance 'http-transport
-                                     :port 8083
-                                     :interface "127.0.0.1"))
+    (let ((transport (make-instance 'http-transport
+                                    :port 8083
+                                    :interface "127.0.0.1"))
            (fake-server (gensym "FAKE-CLACK-SERVER"))
            (captured-app nil)
            (captured-args nil)
@@ -158,7 +156,7 @@
                     (lambda (message)
                       (declare (ignore message))
                       (values))))
-      
+
       (ok (eq (transport-server transport)
               fake-server)
           "Server returned by clack:clackup should be stored in the transport")
@@ -207,7 +205,7 @@
                     :problem :abort)))
         ;; This call should not signal join-thread-error:
         (stop-loop transport))
-      
+
       (ok stop-called
           "clack:stop should be called even if it errors")
       (ok (not (transport-running-p transport))

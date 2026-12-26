@@ -2,8 +2,7 @@
   (:use #:cl)
   (:import-from #:rove
                 #:deftest
-                #:ok
-                #:testing))
+                #:ok))
 (in-package #:40ants-mcp-tests/core)
 
 

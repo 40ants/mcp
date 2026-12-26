@@ -1,15 +1,6 @@
 (uiop:define-package #:40ants-mcp/server/api/initialize
   (:use #:cl)
-  (:import-from #:openrpc-server/method
-                #:method-info
-                #:method-thunk)
   (:import-from #:log)
-  (:import-from #:serapeum
-                #:fmt
-                #:dict*
-                #:->
-                #:dict
-                #:soft-list-of)
   (:import-from #:serapeum
                 #:dict)
   (:import-from #:40ants-mcp/server/definition

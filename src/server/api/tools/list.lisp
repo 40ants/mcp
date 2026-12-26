@@ -4,19 +4,13 @@
                 #:api-methods)
   (:import-from #:openrpc-server/method
                 #:method-summary
-                #:method-info
-                #:method-thunk)
-  (:import-from #:openrpc-server/discovery
-                #:rpc-discover)
+                #:method-info)
   (:import-from #:log)
   (:import-from #:serapeum
-                #:fmt
-                #:dict*
                 #:->
                 #:dict
+                #:dict*
                 #:soft-list-of)
-  (:import-from #:serapeum
-                #:dict)
   (:import-from #:openrpc-server/utils
                 #:sym-to-api-string)
   (:import-from #:40ants-mcp/server/definition

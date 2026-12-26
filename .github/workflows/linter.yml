@@ -53,6 +53,19 @@
           "name": "Run Linter",
           "run": "qlot exec 40ants-linter --system \"40ants-mcp, 40ants-mcp-docs, 40ants-mcp-tests\" --imports",
           "shell": "bash"
+        },
+        {
+          "name": "Install Mallet",
+          "run": "installer=\"$RUNNER_TEMP/install-mallet.sh\"\ncurl -fsSL \"https://raw.githubusercontent.com/fukamachi/mallet/$MALLET_VERSION/scripts/install.sh\" -o \"$installer\"\nMALLET_INSTALL_DIR=\"$HOME/.local/bin\" sh \"$installer\"\nprintf '%s\\n' \"$HOME/.local/bin\" >> \"$GITHUB_PATH\"",
+          "shell": "bash",
+          "env": {
+            "MALLET_VERSION": "0.10.1"
+          }
+        },
+        {
+          "name": "Run Mallet",
+          "run": "mallet .",
+          "shell": "bash"
         }
       ]
     }
