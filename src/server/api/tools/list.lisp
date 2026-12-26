@@ -9,9 +9,8 @@
   (:import-from #:serapeum
                 #:->
                 #:dict
+                #:dict*
                 #:soft-list-of)
-  (:import-from #:serapeum
-                #:dict)
   (:import-from #:openrpc-server/utils
                 #:sym-to-api-string)
   (:import-from #:40ants-mcp/server/definition
