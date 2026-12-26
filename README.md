@@ -137,7 +137,7 @@ For more examples, check the `examples/` directory in the source code.
 
 <a id="x-28-23A-28-2823-29-20BASE-CHAR-20-2E-20-2240ANTS-MCP-2FCONTENT-2FBASE-22-29-20PACKAGE-29"></a>
 
-#### [package](7ba7) `40ants-mcp/content/base`
+#### [package](c04b) `40ants-mcp/content/base`
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-7C-4040ANTS-MCP-2FCONTENT-2FBASE-3FClasses-SECTION-7C-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -149,13 +149,13 @@ For more examples, check the `examples/` directory in the source code.
 
 <a id="x-2840ANTS-MCP-2FCONTENT-2FBASE-3ACONTENT-20CLASS-29"></a>
 
-###### [class](347d) `40ants-mcp/content/base:content` ()
+###### [class](954c) `40ants-mcp/content/base:content` ()
 
 **Readers**
 
 <a id="x-2840ANTS-MCP-2FCONTENT-2FBASE-3ACONTENT-TYPE-20-2840ANTS-DOC-2FLOCATIVES-3AREADER-2040ANTS-MCP-2FCONTENT-2FBASE-3ACONTENT-29-29"></a>
 
-###### [reader](cd03) `40ants-mcp/content/base:content-type` (content) (:TYPE = "unknown")
+###### [reader](11ad) `40ants-mcp/content/base:content-type` (content) (:TYPE = "unknown")
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-4040ANTS-MCP-2FCONTENT-2FTEXT-3FPACKAGE-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -163,7 +163,7 @@ For more examples, check the `examples/` directory in the source code.
 
 <a id="x-28-23A-28-2823-29-20BASE-CHAR-20-2E-20-2240ANTS-MCP-2FCONTENT-2FTEXT-22-29-20PACKAGE-29"></a>
 
-#### [package](6dea) `40ants-mcp/content/text`
+#### [package](6ff3) `40ants-mcp/content/text`
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-7C-4040ANTS-MCP-2FCONTENT-2FTEXT-3FClasses-SECTION-7C-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -175,13 +175,13 @@ For more examples, check the `examples/` directory in the source code.
 
 <a id="x-2840ANTS-MCP-2FCONTENT-2FTEXT-3ATEXT-CONTENT-20CLASS-29"></a>
 
-###### [class](b3cb) `40ants-mcp/content/text:text-content` (content)
+###### [class](6081) `40ants-mcp/content/text:text-content` (content)
 
 **Readers**
 
 <a id="x-2840ANTS-MCP-2FCONTENT-2FTEXT-3ACONTENT-TEXT-20-2840ANTS-DOC-2FLOCATIVES-3AREADER-2040ANTS-MCP-2FCONTENT-2FTEXT-3ATEXT-CONTENT-29-29"></a>
 
-###### [reader](dc8f) `40ants-mcp/content/text:content-text` (text-content) (:text)
+###### [reader](36b7) `40ants-mcp/content/text:content-text` (text-content) (:text)
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-4040ANTS-MCP-2FHTTP-TRANSPORT-3FPACKAGE-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -189,7 +189,7 @@ For more examples, check the `examples/` directory in the source code.
 
 <a id="x-28-23A-28-2825-29-20BASE-CHAR-20-2E-20-2240ANTS-MCP-2FHTTP-TRANSPORT-22-29-20PACKAGE-29"></a>
 
-#### [package](88e6) `40ants-mcp/http-transport`
+#### [package](916f) `40ants-mcp/http-transport`
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-7C-4040ANTS-MCP-2FHTTP-TRANSPORT-3FClasses-SECTION-7C-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -201,68 +201,50 @@ For more examples, check the `examples/` directory in the source code.
 
 <a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-20CLASS-29"></a>
 
-###### [class](b290) `40ants-mcp/http-transport:http-transport` ()
+###### [class](ccf8) `40ants-mcp/http-transport:http-transport` ()
 
 `HTTP` transport implementation for `MCP` (Model Context Protocol) communication.
 This class handles `JSON-RPC` message exchange via `HTTP` `POST` requests.
 
-**Readers**
-
-<a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3ATRANSPORT-LACK-APP-20-2840ANTS-DOC-2FLOCATIVES-3AREADER-2040ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-29-29"></a>
-
-###### [reader](230a) `40ants-mcp/http-transport:transport-lack-app` (http-transport) ()
-
-Lack application instance
-
-<a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3ATRANSPORT-MESSAGE-HANDLER-20-2840ANTS-DOC-2FLOCATIVES-3AREADER-2040ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-29-29"></a>
-
-###### [reader](8339) `40ants-mcp/http-transport:transport-message-handler` (http-transport) ()
-
-Function to handle incoming messages
-
-<a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3ATRANSPORT-PORT-20-2840ANTS-DOC-2FLOCATIVES-3AREADER-2040ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-29-29"></a>
-
-###### [reader](7034) `40ants-mcp/http-transport:transport-port` (http-transport) (:port = 8080)
-
-Port number to listen on.
-
-<a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3ATRANSPORT-RUNNING-P-20-2840ANTS-DOC-2FLOCATIVES-3AREADER-2040ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-29-29"></a>
-
-###### [reader](5e7c) `40ants-mcp/http-transport:transport-running-p` (http-transport) (= t)
-
-Flag indicating if transport is active
-
-<a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3ATRANSPORT-SERVER-20-2840ANTS-DOC-2FLOCATIVES-3AREADER-2040ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-29-29"></a>
-
-###### [reader](752d) `40ants-mcp/http-transport:transport-server` (http-transport) ()
-
-Clack server instance
-
 **Accessors**
-
-<a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3ATRANSPORT-LACK-APP-20-2840ANTS-DOC-2FLOCATIVES-3AACCESSOR-2040ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-29-29"></a>
-
-###### [accessor](230a) `40ants-mcp/http-transport:transport-lack-app` (http-transport) ()
-
-Lack application instance
-
-<a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3ATRANSPORT-MESSAGE-HANDLER-20-2840ANTS-DOC-2FLOCATIVES-3AACCESSOR-2040ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-29-29"></a>
-
-###### [accessor](8339) `40ants-mcp/http-transport:transport-message-handler` (http-transport) ()
-
-Function to handle incoming messages
-
-<a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3ATRANSPORT-RUNNING-P-20-2840ANTS-DOC-2FLOCATIVES-3AACCESSOR-2040ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-29-29"></a>
-
-###### [accessor](5e7c) `40ants-mcp/http-transport:transport-running-p` (http-transport) (= t)
-
-Flag indicating if transport is active
 
 <a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3ATRANSPORT-SERVER-20-2840ANTS-DOC-2FLOCATIVES-3AACCESSOR-2040ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-29-29"></a>
 
-###### [accessor](752d) `40ants-mcp/http-transport:transport-server` (http-transport) ()
+###### [accessor](64ef) `40ants-mcp/http-transport:transport-server` (http-transport) ()
 
 Clack server instance
+
+<a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3ATRANSPORT-RUNNING-P-20-2840ANTS-DOC-2FLOCATIVES-3AACCESSOR-2040ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-29-29"></a>
+
+###### [accessor](130f) `40ants-mcp/http-transport:transport-running-p` (http-transport) (= t)
+
+Flag indicating if transport is active
+
+<a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3ATRANSPORT-MESSAGE-HANDLER-20-2840ANTS-DOC-2FLOCATIVES-3AACCESSOR-2040ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-29-29"></a>
+
+###### [accessor](415c) `40ants-mcp/http-transport:transport-message-handler` (http-transport) ()
+
+Function to handle incoming messages
+
+<a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3ATRANSPORT-LACK-APP-20-2840ANTS-DOC-2FLOCATIVES-3AACCESSOR-2040ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-29-29"></a>
+
+###### [accessor](b94f) `40ants-mcp/http-transport:transport-lack-app` (http-transport) ()
+
+Lack application instance
+
+**Readers**
+
+<a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3ATRANSPORT-PORT-20-2840ANTS-DOC-2FLOCATIVES-3AREADER-2040ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-29-29"></a>
+
+###### [reader](05dd) `40ants-mcp/http-transport:transport-port` (http-transport) (:port = 8080)
+
+Port number to listen on.
+
+<a id="x-2840ANTS-MCP-2FHTTP-TRANSPORT-3ATRANSPORT-INTERFACE-20-2840ANTS-DOC-2FLOCATIVES-3AREADER-2040ANTS-MCP-2FHTTP-TRANSPORT-3AHTTP-TRANSPORT-29-29"></a>
+
+###### [reader](be24) `40ants-mcp/http-transport:transport-interface` (http-transport) (:interface = "0.0.0.0")
+
+Interface to bind to.
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-4040ANTS-MCP-2FSERVER-2FDEFINITION-3FPACKAGE-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -270,7 +252,7 @@ Clack server instance
 
 <a id="x-28-23A-28-2828-29-20BASE-CHAR-20-2E-20-2240ANTS-MCP-2FSERVER-2FDEFINITION-22-29-20PACKAGE-29"></a>
 
-#### [package](ef30) `40ants-mcp/server/definition`
+#### [package](b6cf) `40ants-mcp/server/definition`
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-7C-4040ANTS-MCP-2FSERVER-2FDEFINITION-3FClasses-SECTION-7C-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -282,13 +264,13 @@ Clack server instance
 
 <a id="x-2840ANTS-MCP-2FSERVER-2FDEFINITION-3AMCP-SERVER-20CLASS-29"></a>
 
-###### [class](9f32) `40ants-mcp/server/definition:mcp-server` (api)
+###### [class](62bc) `40ants-mcp/server/definition:mcp-server` (api)
 
 **Readers**
 
 <a id="x-2840ANTS-MCP-2FSERVER-2FDEFINITION-3ASERVER-TOOLS-COLLECTIONS-20-2840ANTS-DOC-2FLOCATIVES-3AREADER-2040ANTS-MCP-2FSERVER-2FDEFINITION-3AMCP-SERVER-29-29"></a>
 
-###### [reader](0e16) `40ants-mcp/server/definition:server-tools-collections` (mcp-server) (collections = nil)
+###### [reader](5b7e) `40ants-mcp/server/definition:server-tools-collections` (mcp-server) (collections = nil)
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-7C-4040ANTS-MCP-2FSERVER-2FDEFINITION-3FFunctions-SECTION-7C-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -296,7 +278,7 @@ Clack server instance
 
 <a id="x-2840ANTS-MCP-2FSERVER-2FDEFINITION-3ASTART-SERVER-20FUNCTION-29"></a>
 
-##### [function](b145) `40ants-mcp/server/definition:start-server` tools-collections &key (transport :stdio) (port 8080)
+##### [function](559f) `40ants-mcp/server/definition:start-server` tools-collections &key (transport :stdio) (port 8080) interface
 
 Start the `MCP` server with specified transport.
 `TRANSPORT` can be :stdio or :http.
@@ -308,7 +290,7 @@ Start the `MCP` server with specified transport.
 
 <a id="x-28-23A-28-2824-29-20BASE-CHAR-20-2E-20-2240ANTS-MCP-2FSERVER-2FERRORS-22-29-20PACKAGE-29"></a>
 
-#### [package](9049) `40ants-mcp/server/errors`
+#### [package](a573) `40ants-mcp/server/errors`
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-7C-4040ANTS-MCP-2FSERVER-2FERRORS-3FClasses-SECTION-7C-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -320,7 +302,7 @@ Start the `MCP` server with specified transport.
 
 <a id="x-2840ANTS-MCP-2FSERVER-2FERRORS-3ATOOL-ERROR-20CONDITION-29"></a>
 
-###### [condition](038d) `40ants-mcp/server/errors:tool-error` ()
+###### [condition](ea7e) `40ants-mcp/server/errors:tool-error` ()
 
 You should signal this error in case if the tool can't accomplish it's job.
 
@@ -328,7 +310,7 @@ You should signal this error in case if the tool can't accomplish it's job.
 
 <a id="x-2840ANTS-MCP-2FSERVER-2FERRORS-3ATOOL-ERROR-CONTENT-20-2840ANTS-DOC-2FLOCATIVES-3AREADER-2040ANTS-MCP-2FSERVER-2FERRORS-3ATOOL-ERROR-29-29"></a>
 
-###### [reader](038d) `40ants-mcp/server/errors:tool-error-content` (tool-error) (:content)
+###### [reader](ea7e) `40ants-mcp/server/errors:tool-error-content` (tool-error) (:content)
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-4040ANTS-MCP-2FSTDIO-TRANSPORT-3FPACKAGE-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -336,7 +318,7 @@ You should signal this error in case if the tool can't accomplish it's job.
 
 <a id="x-28-23A-28-2826-29-20BASE-CHAR-20-2E-20-2240ANTS-MCP-2FSTDIO-TRANSPORT-22-29-20PACKAGE-29"></a>
 
-#### [package](9f3a) `40ants-mcp/stdio-transport`
+#### [package](5ea0) `40ants-mcp/stdio-transport`
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-7C-4040ANTS-MCP-2FSTDIO-TRANSPORT-3FClasses-SECTION-7C-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -348,51 +330,31 @@ You should signal this error in case if the tool can't accomplish it's job.
 
 <a id="x-2840ANTS-MCP-2FSTDIO-TRANSPORT-3ASTDIO-TRANSPORT-20CLASS-29"></a>
 
-###### [class](776e) `40ants-mcp/stdio-transport:stdio-transport` ()
+###### [class](6309) `40ants-mcp/stdio-transport:stdio-transport` ()
 
 `STDIO` transport implementation for `MCP` (Model Context Protocol) communication.
 This class handles `JSON-RPC` message exchange via standard input/output streams.
 It is designed to work with the `MCP` protocol specification for `AI` model communication.
 
-**Readers**
-
-<a id="x-2840ANTS-MCP-2FSTDIO-TRANSPORT-3ATRANSPORT-INPUT-20-2840ANTS-DOC-2FLOCATIVES-3AREADER-2040ANTS-MCP-2FSTDIO-TRANSPORT-3ASTDIO-TRANSPORT-29-29"></a>
-
-###### [reader](6de0) `40ants-mcp/stdio-transport:transport-input` (stdio-transport) (:input-stream = \*standard-input\*)
-
-Input stream for reading `JSON-RPC` messages. Defaults to *standard-input*.
-
-<a id="x-2840ANTS-MCP-2FSTDIO-TRANSPORT-3ATRANSPORT-OUTPUT-20-2840ANTS-DOC-2FLOCATIVES-3AREADER-2040ANTS-MCP-2FSTDIO-TRANSPORT-3ASTDIO-TRANSPORT-29-29"></a>
-
-###### [reader](3063) `40ants-mcp/stdio-transport:transport-output` (stdio-transport) (:output-stream = \*standard-output\*)
-
-Output stream for writing `JSON-RPC` responses. Defaults to *standard-output*.
-
-<a id="x-2840ANTS-MCP-2FSTDIO-TRANSPORT-3ATRANSPORT-RUNNING-P-20-2840ANTS-DOC-2FLOCATIVES-3AREADER-2040ANTS-MCP-2FSTDIO-TRANSPORT-3ASTDIO-TRANSPORT-29-29"></a>
-
-###### [reader](02aa) `40ants-mcp/stdio-transport:transport-running-p` (stdio-transport) (= t)
-
-Flag indicating if transport is active and processing messages.
-
 **Accessors**
-
-<a id="x-2840ANTS-MCP-2FSTDIO-TRANSPORT-3ATRANSPORT-INPUT-20-2840ANTS-DOC-2FLOCATIVES-3AACCESSOR-2040ANTS-MCP-2FSTDIO-TRANSPORT-3ASTDIO-TRANSPORT-29-29"></a>
-
-###### [accessor](6de0) `40ants-mcp/stdio-transport:transport-input` (stdio-transport) (:input-stream = \*standard-input\*)
-
-Input stream for reading `JSON-RPC` messages. Defaults to *standard-input*.
-
-<a id="x-2840ANTS-MCP-2FSTDIO-TRANSPORT-3ATRANSPORT-OUTPUT-20-2840ANTS-DOC-2FLOCATIVES-3AACCESSOR-2040ANTS-MCP-2FSTDIO-TRANSPORT-3ASTDIO-TRANSPORT-29-29"></a>
-
-###### [accessor](3063) `40ants-mcp/stdio-transport:transport-output` (stdio-transport) (:output-stream = \*standard-output\*)
-
-Output stream for writing `JSON-RPC` responses. Defaults to *standard-output*.
 
 <a id="x-2840ANTS-MCP-2FSTDIO-TRANSPORT-3ATRANSPORT-RUNNING-P-20-2840ANTS-DOC-2FLOCATIVES-3AACCESSOR-2040ANTS-MCP-2FSTDIO-TRANSPORT-3ASTDIO-TRANSPORT-29-29"></a>
 
-###### [accessor](02aa) `40ants-mcp/stdio-transport:transport-running-p` (stdio-transport) (= t)
+###### [accessor](42c9) `40ants-mcp/stdio-transport:transport-running-p` (stdio-transport) (= t)
 
 Flag indicating if transport is active and processing messages.
+
+<a id="x-2840ANTS-MCP-2FSTDIO-TRANSPORT-3ATRANSPORT-OUTPUT-20-2840ANTS-DOC-2FLOCATIVES-3AACCESSOR-2040ANTS-MCP-2FSTDIO-TRANSPORT-3ASTDIO-TRANSPORT-29-29"></a>
+
+###### [accessor](e28b) `40ants-mcp/stdio-transport:transport-output` (stdio-transport) (:output-stream = \*standard-output\*)
+
+Output stream for writing `JSON-RPC` responses. Defaults to *standard-output*.
+
+<a id="x-2840ANTS-MCP-2FSTDIO-TRANSPORT-3ATRANSPORT-INPUT-20-2840ANTS-DOC-2FLOCATIVES-3AACCESSOR-2040ANTS-MCP-2FSTDIO-TRANSPORT-3ASTDIO-TRANSPORT-29-29"></a>
+
+###### [accessor](a48e) `40ants-mcp/stdio-transport:transport-input` (stdio-transport) (:input-stream = \*standard-input\*)
+
+Input stream for reading `JSON-RPC` messages. Defaults to *standard-input*.
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-7C-4040ANTS-MCP-2FSTDIO-TRANSPORT-3FGenerics-SECTION-7C-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -400,13 +362,13 @@ Flag indicating if transport is active and processing messages.
 
 <a id="x-2840ANTS-MCP-2FTRANSPORT-2FBASE-3ARECEIVE-MESSAGE-20GENERIC-FUNCTION-29"></a>
 
-##### [generic-function](a41d) `40ants-mcp/transport/base:receive-message` transport
+##### [generic-function](2d5b) `40ants-mcp/transport/base:receive-message` transport
 
 Receive a `JSON-RPC` message, returns a message or `NIL`.
 
 <a id="x-2840ANTS-MCP-2FTRANSPORT-2FBASE-3ASEND-MESSAGE-20GENERIC-FUNCTION-29"></a>
 
-##### [generic-function](c6ea) `40ants-mcp/transport/base:send-message` transport message
+##### [generic-function](d000) `40ants-mcp/transport/base:send-message` transport message
 
 Send a `JSON-RPC` message, returns no values.
 
@@ -416,7 +378,7 @@ Send a `JSON-RPC` message, returns no values.
 
 <a id="x-28-23A-28-2816-29-20BASE-CHAR-20-2E-20-2240ANTS-MCP-2FTOOLS-22-29-20PACKAGE-29"></a>
 
-#### [package](e8e4) `40ants-mcp/tools`
+#### [package](cd99) `40ants-mcp/tools`
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-7C-4040ANTS-MCP-2FTOOLS-3FMacros-SECTION-7C-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -424,7 +386,7 @@ Send a `JSON-RPC` message, returns no values.
 
 <a id="x-2840ANTS-MCP-2FTOOLS-3ADEFINE-TOOL-20-2840ANTS-DOC-2FLOCATIVES-3AMACRO-29-29"></a>
 
-##### [macro](19bc) `40ants-mcp/tools:define-tool` name args &body body
+##### [macro](6189) `40ants-mcp/tools:define-tool` name args &body body
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-4040ANTS-MCP-2FTRANSPORT-2FBASE-3FPACKAGE-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -432,7 +394,7 @@ Send a `JSON-RPC` message, returns no values.
 
 <a id="x-28-23A-28-2825-29-20BASE-CHAR-20-2E-20-2240ANTS-MCP-2FTRANSPORT-2FBASE-22-29-20PACKAGE-29"></a>
 
-#### [package](6304) `40ants-mcp/transport/base`
+#### [package](d464) `40ants-mcp/transport/base`
 
 <a id="x-2840ANTS-MCP-DOCS-2FINDEX-3A-3A-7C-4040ANTS-MCP-2FTRANSPORT-2FBASE-3FGenerics-SECTION-7C-2040ANTS-DOC-2FLOCATIVES-3ASECTION-29"></a>
 
@@ -440,25 +402,25 @@ Send a `JSON-RPC` message, returns no values.
 
 <a id="x-2840ANTS-MCP-2FTRANSPORT-2FBASE-3ARECEIVE-MESSAGE-20GENERIC-FUNCTION-29"></a>
 
-##### [generic-function](a41d) `40ants-mcp/transport/base:receive-message` transport
+##### [generic-function](2d5b) `40ants-mcp/transport/base:receive-message` transport
 
 Receive a `JSON-RPC` message, returns a message or `NIL`.
 
 <a id="x-2840ANTS-MCP-2FTRANSPORT-2FBASE-3ASEND-MESSAGE-20GENERIC-FUNCTION-29"></a>
 
-##### [generic-function](c6ea) `40ants-mcp/transport/base:send-message` transport message
+##### [generic-function](d000) `40ants-mcp/transport/base:send-message` transport message
 
 Send a `JSON-RPC` message, returns no values.
 
 <a id="x-2840ANTS-MCP-2FTRANSPORT-2FBASE-3ASTART-LOOP-20GENERIC-FUNCTION-29"></a>
 
-##### [generic-function](6fc2) `40ants-mcp/transport/base:start-loop` transport message-handler
+##### [generic-function](f445) `40ants-mcp/transport/base:start-loop` transport message-handler
 
 Starts message processing using given transport.
 
 <a id="x-2840ANTS-MCP-2FTRANSPORT-2FBASE-3ASTOP-LOOP-20GENERIC-FUNCTION-29"></a>
 
-##### [generic-function](cd26) `40ants-mcp/transport/base:stop-loop` transport
+##### [generic-function](3c40) `40ants-mcp/transport/base:stop-loop` transport
 
 Stops message processing using given transport.
 
@@ -467,37 +429,38 @@ Stops message processing using given transport.
 [348e]: https://40ants.com/openrpc/
 [e31f]: https://github.com/40ants/mcp
 [04f0]: https://github.com/40ants/mcp/actions
-[7ba7]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/content/base.lisp#L1
-[347d]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/content/base.lisp#L8
-[cd03]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/content/base.lisp#L9
-[6dea]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/content/text.lisp#L1
-[b3cb]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/content/text.lisp#L11
-[dc8f]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/content/text.lisp#L12
-[88e6]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/http-transport.lisp#L1
-[b290]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/http-transport.lisp#L35
-[7034]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/http-transport.lisp#L36
-[230a]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/http-transport.lisp#L40
-[752d]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/http-transport.lisp#L42
-[8339]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/http-transport.lisp#L44
-[5e7c]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/http-transport.lisp#L46
-[ef30]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/server/definition.lisp#L1
-[b145]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/server/definition.lisp#L104
-[9f32]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/server/definition.lisp#L38
-[0e16]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/server/definition.lisp#L39
-[9049]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/server/errors.lisp#L1
-[038d]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/server/errors.lisp#L10
-[9f3a]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/stdio-transport.lisp#L1
-[776e]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/stdio-transport.lisp#L19
-[6de0]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/stdio-transport.lisp#L20
-[3063]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/stdio-transport.lisp#L24
-[02aa]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/stdio-transport.lisp#L28
-[e8e4]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/tools.lisp#L1
-[19bc]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/tools.lisp#L10
-[6304]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/transport/base.lisp#L1
-[6fc2]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/transport/base.lisp#L10
-[cd26]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/transport/base.lisp#L14
-[a41d]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/transport/base.lisp#L18
-[c6ea]: https://github.com/40ants/mcp/blob/85602aa0a65bee2c0b4df0d1328de71fe7d592e4/src/transport/base.lisp#L22
+[c04b]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/content/base.lisp#L1
+[954c]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/content/base.lisp#L8
+[11ad]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/content/base.lisp#L9
+[6ff3]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/content/text.lisp#L1
+[6081]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/content/text.lisp#L11
+[36b7]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/content/text.lisp#L12
+[916f]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/http-transport.lisp#L1
+[ccf8]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/http-transport.lisp#L35
+[05dd]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/http-transport.lisp#L36
+[be24]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/http-transport.lisp#L40
+[b94f]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/http-transport.lisp#L44
+[64ef]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/http-transport.lisp#L46
+[415c]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/http-transport.lisp#L48
+[130f]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/http-transport.lisp#L50
+[b6cf]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/server/definition.lisp#L1
+[62bc]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/server/definition.lisp#L27
+[5b7e]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/server/definition.lisp#L28
+[559f]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/server/definition.lisp#L94
+[a573]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/server/errors.lisp#L1
+[ea7e]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/server/errors.lisp#L10
+[5ea0]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/stdio-transport.lisp#L1
+[6309]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/stdio-transport.lisp#L19
+[a48e]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/stdio-transport.lisp#L20
+[e28b]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/stdio-transport.lisp#L24
+[42c9]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/stdio-transport.lisp#L28
+[cd99]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/tools.lisp#L1
+[6189]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/tools.lisp#L10
+[d464]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/transport/base.lisp#L1
+[f445]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/transport/base.lisp#L10
+[3c40]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/transport/base.lisp#L14
+[2d5b]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/transport/base.lisp#L18
+[d000]: https://github.com/40ants/mcp/blob/c3a3d0b2e963aab93e2605163ac4b602a07427b5/src/transport/base.lisp#L22
 [6ed2]: https://github.com/40ants/mcp/issues
 [473e]: https://modelcontextprotocol.io/
 [8236]: https://quickdocs.org/alexandria
